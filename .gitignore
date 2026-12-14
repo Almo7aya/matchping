@@ -2,3 +2,5 @@ dist/
 *.log
 Thumbs.db
 .DS_Store
+# machine details for coding agents (see AGENTS.md)
+AGENTS.local.md
